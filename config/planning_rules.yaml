@@ -1,0 +1,41 @@
+planning_horizon:
+  rolling_months: 12
+  currency: AED
+  fx_reference_pairs:
+    EUR_AED: 4.02
+    USD_AED: 3.6725
+
+inventory_targets:
+  target_forward_cover_weeks:
+    Core_Permanent: 10.0
+    Seasonal: 7.0
+    Scarce_Icon: 4.0
+  min_forward_cover_weeks:
+    Core_Permanent: 6.0
+    Seasonal: 4.0
+    Scarce_Icon: 2.0
+  max_stock_to_sales_ratio:
+    Core_Permanent: 3.2
+    Seasonal: 2.4
+    Scarce_Icon: 1.8
+
+commercial_guardrails:
+  min_gross_margin_pct: 0.58
+  target_gmroi: 2.60
+  max_planned_markdown_rate:
+    Core_Permanent: 0.02
+    Seasonal: 0.14
+    Scarce_Icon: 0.00
+  slow_moving_age_days: 90
+  aged_stock_age_days: 180
+  eol_stock_age_days: 270
+  weekly_carrying_cost_rate: 0.0035
+
+supply_constraints:
+  enforce_production_capacity: true
+  enforce_material_availability: true
+  enforce_lead_time_shift: true
+  default_capacity_utilization_cap: 0.90
+  otb_flexibility_reserve_pct: 0.12
+  reallocation_min_donor_cover_weeks: 11.0
+  reallocation_receiver_trigger_weeks: 5.0

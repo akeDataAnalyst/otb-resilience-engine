@@ -1,0 +1,17 @@
+scenario_name,metier,product_family,lifecycle_tier,kpi_01_otb_aed,kpi_04_supply_constrained_intake_aed,kpi_09_gross_margin_pct,kpi_10_gmroi,kpi_15_margin_at_risk_aed,kpi_21_recovery_capital_requirement_aed
+base_case,Silk_Textiles,Carre_Scarves,Seasonal,1518575.0,1007515.0,0.5965,0.5921,0.0,1097790.0
+base_case,Perfume_Beauty,Haute_Parfumerie,Core_Permanent,945336.0,834564.0,0.5952,0.5371,0.0,531216.0
+base_case,Silk_Textiles,Cashmere_Shawls,Core_Permanent,5862060.0,2527930.0,0.5735,0.5214,0.0,4793990.0
+base_case,Leather_Goods,Signature_Totes,Scarce_Icon,9475750.0,4161500.0,0.5085,0.4504,0.0,7076000.0
+base_case,RTW_Fashion,Resort_Separates,Seasonal,4198740.0,2517320.0,0.5806,0.4504,0.0,3140540.0
+base_case,Leather_Goods,Small_Leather,Core_Permanent,1046400.0,2398800.0,0.5714,0.4013,0.0,676560.0
+base_case,RTW_Fashion,Outerwear_Jackets,Seasonal,1479920.0,4161040.0,0.5806,0.399,0.0,641160.0
+base_case,Watches_Jewelry,Fine_Timepieces,Scarce_Icon,5313000.0,5438400.0,0.5217,0.3613,0.0,3209800.0
+geopolitical_shock,Silk_Textiles,Carre_Scarves,Seasonal,621621.19,390971.49,0.543,0.2344,3947895.18,1283290.28
+geopolitical_shock,Perfume_Beauty,Haute_Parfumerie,Core_Permanent,265761.51,752695.74,0.5416,0.1823,3070403.4,357133.84
+geopolitical_shock,RTW_Fashion,Resort_Separates,Seasonal,1757277.6,1257301.5,0.5251,0.1788,7128367.0,3695789.12
+geopolitical_shock,Silk_Textiles,Cashmere_Shawls,Core_Permanent,984289.72,2592586.94,0.517,0.1736,12680774.0,3017897.33
+geopolitical_shock,RTW_Fashion,Outerwear_Jackets,Seasonal,475831.2,2317321.5,0.5251,0.1614,14637163.0,1320608.25
+geopolitical_shock,Leather_Goods,Small_Leather,Core_Permanent,260928.0,2491047.0,0.5146,0.1372,9151722.0,820428.3
+geopolitical_shock,Leather_Goods,Signature_Totes,Scarce_Icon,2551862.26,4394326.52,0.4433,0.1323,12659101.25,4695656.45
+geopolitical_shock,Watches_Jewelry,Fine_Timepieces,Scarce_Icon,2297163.0,5884923.0,0.4584,0.1205,20150885.0,3489345.75

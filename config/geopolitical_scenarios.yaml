@@ -1,0 +1,58 @@
+scenarios:
+  base_case:
+    description: Baseline 12-month Gulf demand, standard lead times, and reference FX/freight
+    sales_shock_pct: 0.00
+    tourism_change_pct: 0.00
+    mall_footfall_change_pct: 0.00
+    flight_disruption_pct: 0.00
+    freight_cost_change_pct: 0.00
+    insurance_cost_change_pct: 0.00
+    material_cost_change_pct: 0.00
+    delivery_delay_weeks: 0.0
+    store_closure_risk_pct: 0.00
+    recovery_rebound_pct: 0.00
+
+  sales_downside:
+    description: 10% demand softening across GCC boutiques with normal supply arrivals
+    sales_shock_pct: -0.10
+    tourism_change_pct: -0.15
+    mall_footfall_change_pct: -0.10
+    flight_disruption_pct: -0.05
+    freight_cost_change_pct: 0.02
+    insurance_cost_change_pct: 0.02
+    material_cost_change_pct: 0.00
+    delivery_delay_weeks: 0.0
+    store_closure_risk_pct: 0.00
+    recovery_rebound_pct: 0.08
+
+  delivery_cost_shock:
+    description: Two-week inbound delay plus 15% freight/insurance inflation and capacity strain
+    sales_shock_pct: -0.04
+    tourism_change_pct: -0.05
+    mall_footfall_change_pct: -0.04
+    flight_disruption_pct: -0.15
+    freight_cost_change_pct: 0.15
+    insurance_cost_change_pct: 0.15
+    material_cost_change_pct: 0.06
+    delivery_delay_weeks: 2.0
+    store_closure_risk_pct: 0.02
+    recovery_rebound_pct: 0.05
+
+  geopolitical_shock:
+    description: Regional shock with -40% tourism, -30% mall traffic, +2 wk delay, and +15% freight/insurance
+    sales_shock_pct: -0.22
+    tourism_change_pct: -0.40
+    mall_footfall_change_pct: -0.30
+    flight_disruption_pct: -0.35
+    freight_cost_change_pct: 0.15
+    insurance_cost_change_pct: 0.15
+    material_cost_change_pct: 0.10
+    delivery_delay_weeks: 2.0
+    store_closure_risk_pct: 0.08
+    recovery_rebound_pct: 0.15
+
+playbook_multipliers:
+  protect_core_vip_otb_mult: 1.05
+  reduce_non_core_otb_mult: 0.65
+  pause_tourist_seasonal_otb_mult: 0.25
+  redirect_excess_stock_share: 0.35

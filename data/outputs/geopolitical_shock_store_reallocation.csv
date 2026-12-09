@@ -1,0 +1,13 @@
+store_group,country,lifecycle_tier,resilience_action,otb_cost_aed,constrained_intake_cost_aed,redirectable_stock_units,inventory_value_at_risk_aed,supply_delay_exposure_aed,recovery_capital_aed
+GCC_CrossBorder,Bahrain,Core_Permanent,Protect_Core_VIP,84185.52,937814.1799999999,1805.4,11552641.54,286520.0,913635.31
+GCC_CrossBorder,Bahrain,Scarce_Icon,Protect_Core_VIP,1722702.37,1363303.51,368.3,23558378.240000002,397900.0,2314603.5
+GCC_CrossBorder,Bahrain,Seasonal,Extend_Safety_And_Expedite,716260.14,988904.41,1376.5,16054466.120000001,498910.0,1303157.6400000001
+GCC_CrossBorder,Kuwait,Core_Permanent,Protect_Core_VIP,245990.32,1002233.06,1927.7,11449907.94,553336.0,607439.03
+GCC_CrossBorder,Kuwait,Scarce_Icon,Protect_Core_VIP,353906.25,1938783.37,407.0,23123894.64,690900.0,265118.25
+GCC_CrossBorder,Kuwait,Seasonal,Extend_Safety_And_Expedite,237031.34,1121531.32,1330.9,13419040.26,725285.0,313089.75
+GCC_CrossBorder,Qatar,Core_Permanent,Protect_Core_VIP,176312.13,1316943.48,2232.1,15438865.15,438344.0,204198.8
+GCC_CrossBorder,Qatar,Scarce_Icon,Protect_Core_VIP,475819.88,2037650.63,380.4,23695297.509999998,784250.0,1064181.94
+GCC_CrossBorder,Qatar,Seasonal,Extend_Safety_And_Expedite,519437.9,840405.31,569.3,6733355.32,506390.0,1266898.58
+UAE_Flagships,UAE,Core_Permanent,Protect_Core_VIP,1004491.26,2579338.96,6836.5,44976895.46,1098264.0,2470186.33
+UAE_Flagships,UAE,Scarce_Icon,Protect_Core_VIP,2296596.76,4939512.01,969.4,58706704.89,943800.0,4541098.51
+UAE_Flagships,UAE,Seasonal,Pause_Tourist_Seasonal,1382000.6099999999,1014753.45,3525.0,35827067.46,824280.0,3416541.68

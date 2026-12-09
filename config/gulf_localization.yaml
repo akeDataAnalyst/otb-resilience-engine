@@ -1,0 +1,53 @@
+hub:
+  hub_id: DXB_LDC
+  hub_country: UAE
+  default_fx_currency: AED
+
+store_groups:
+  UAE_Flagships:
+    stores:
+      - Dubai Mall
+      - Mall of the Emirates
+      - Abu Dhabi
+    country_codes: [UAE]
+    tourist_demand_share: 0.52
+    local_vip_share: 0.48
+    cross_border_customs_days: 0
+    local_assortment_fit_target: 0.92
+  GCC_CrossBorder:
+    stores:
+      - Kuwait
+      - Qatar
+      - Bahrain
+    country_codes: [KWT, QAT, BHR]
+    tourist_demand_share: 0.28
+    local_vip_share: 0.72
+    cross_border_customs_days: 4
+    local_assortment_fit_target: 0.88
+
+seasonality_and_climate:
+  ramadan_eid_uplift:
+    Leather_Goods: 1.22
+    Silk_Textiles: 1.28
+    RTW_Fashion: 1.25
+    Watches_Jewelry: 1.30
+    Perfume_Beauty: 1.20
+  hot_weather_months: [5, 6, 7, 8, 9]
+  hot_weather_multiplier:
+    Silk_Textiles: 1.15
+    RTW_Fashion: 0.85
+    Leather_Goods: 0.92
+    Perfume_Beauty: 1.12
+  peak_tourism_months: [11, 12, 1, 2]
+  peak_tourism_multiplier: 1.18
+
+tier_protection:
+  Core_Permanent:
+    protect_vip_stock: true
+    allow_markdown_in_shock: false
+  Scarce_Icon:
+    protect_vip_stock: true
+    allow_markdown_in_shock: false
+  Seasonal:
+    protect_vip_stock: false
+    allow_markdown_in_shock: true
