@@ -13,7 +13,7 @@
 ## **Problem**
 
 * **Financially Affordable vs. Operationally Feasible:** A buying plan can fit within a nominal budget while breaking store stockroom limits, artisanal production capacity, material availability, or delivery lead times.
-* **Commercial & Brand Misalignment:** Middle East shocks—such as sharp drops in tourism (`-40%`) and mall footfall (`-30%`), two-week delivery delays (`+2 wks`), and freight/insurance spikes (`+15%`)—can leave slow-moving tourist stock stranded while starving high-priority local VIP demand.
+* **Commercial & Brand Misalignment:** Middle East shocks - such as sharp drops in tourism (`-40%`) and mall footfall (`-30%`), two-week delivery delays (`+2 wks`), and freight/insurance spikes (`+15%`) - can leave slow-moving tourist stock stranded while starving high-priority local VIP demand.
 * **Core Planning Question:** Given constrained artisanal supply, long lead times, global planning rules, Gulf demand patterns, and geopolitical shocks, which rolling 12-month intake and reallocation plan best balances net sales, gross margin, inventory productivity, and brand exclusivity?
 
 ---
